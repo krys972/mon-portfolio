@@ -33,7 +33,15 @@
           <span class="contact-detail-icon">📍</span>
           <div class="contact-detail-text">
             <div class="contact-detail-label">Adresse</div>
-            Chemin Capulo 2 Morne Pavillon Morne Pitault
+            Chemin Capulo 2, Morne Pavillon, Morne Pitault, 97240
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <span class="contact-detail-icon">✉️</span>
+          <div class="contact-detail-text">
+            <div class="contact-detail-label">E-mail</div>
+            <a href="mailto:krys.zebelus@gmail.com" class="tool-link">krys.zebelus@gmail.com</a>
           </div>
         </div>
 
@@ -49,31 +57,32 @@
           <span class="contact-detail-icon">🎓</span>
           <div class="contact-detail-text">
             <div class="contact-detail-label">Formation</div>
-            BTS SIO SLAM – École Joseph Gaillard
+            BTS SIO SLAM – AMEP (2e année)
           </div>
         </div>
       </div>
 
-      <div class="contact-form">
+      <!-- TODO: le formulaire n'est relié à aucun service d'envoi. En attendant (Formspree, EmailJS...), il ouvre le client mail du visiteur. -->
+      <form class="contact-form" action="mailto:krys.zebelus@gmail.com" method="post" enctype="text/plain">
         <h2>// Envoyer un message</h2>
         <div class="form-group">
           <label>Nom</label>
-          <input type="text" placeholder="Votre nom complet">
+          <input type="text" name="nom" placeholder="Votre nom complet" required>
         </div>
         <div class="form-group">
           <label>Email</label>
-          <input type="email" placeholder="votre@email.com">
+          <input type="email" name="email" placeholder="votre@email.com" required>
         </div>
         <div class="form-group">
           <label>Sujet</label>
-          <input type="text" placeholder="Objet de votre message">
+          <input type="text" name="sujet" placeholder="Objet de votre message" required>
         </div>
         <div class="form-group">
           <label>Message</label>
-          <textarea placeholder="Votre message..."></textarea>
+          <textarea name="message" required placeholder="Votre message..."></textarea>
         </div>
-        <button class="form-submit">Envoyer le message →</button>
-      </div>
+        <button type="submit" class="form-submit">Envoyer le message →</button>
+      </form>
     </div>
   </section>
 </main>
